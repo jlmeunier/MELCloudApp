@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AeroRemote</string>
+    <string name="login_subtitle">Control your Mitsubishi Electric air conditioners over Wi-Fi with MELCloud Home</string>
+    <string name="login_email_label">Email</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_button_home">Sign in to MELCloud Home</string>
+    <string name="login_button_classic">Sign in to MELCloud Classic</string>
+    <string name="login_security_note">Authenticates directly over HTTPS via Mitsubishi MELCloud Home OAuth. Only encrypted session tokens are stored on this device.</string>
+    <string name="dashboard_all_on">All On</string>
+    <string name="dashboard_all_off">All Off</string>
+    <string name="dashboard_sign_out">Sign Out</string>
+    <string name="dashboard_sign_out_title">Sign out?</string>
+    <string name="dashboard_sign_out_message">Your saved session tokens will be removed from this device.</string>
+    <string name="empty_units_title">No air conditioners found</string>
+    <string name="empty_units_subtitle">Ensure your Mitsubishi Wi-Fi units are registered in the MELCloud Home app, then tap refresh.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "AeroRemote",
+  "description": "Remote Wi-Fi controller for Mitsubishi air conditioners via MELCloud",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
